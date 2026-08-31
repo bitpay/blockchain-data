@@ -80,13 +80,13 @@
     "request": "browser-request"
   },
   "dependencies": {
-    "bn.js": "=2.0.4",
+    "bn.js": "=4.12.3",
     "bs58": "=2.0.0",
     "buffer-compare": "=1.0.0",
-    "elliptic": "=3.0.3",
+    "elliptic": "=6.6.1",
     "hash.js": "=1.0.2",
     "inherits": "=2.0.1",
-    "lodash": "=3.10.1",
+    "lodash": "=4.18.1",
     "sha512": "=0.0.1"
   },
   "devDependencies": {
